@@ -1900,7 +1900,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeProbLogical2 => '施策AとB、どちらを優先する？判断軸を3つ挙げて説明せよ';
 
   @override
-  String get themeProbLogical3 => '会議が毎回長引く。根本原因はどこにあるか構造的に分析せよ';
+  String get themeProbLogical3 => '「AIで効率化した」のに成果が増えない。どこを分解して調べるか';
 
   @override
   String get themeProbLogical4 => '新規事業の参入可否を1分で判断するには？最低限必要な情報は何か';
@@ -1927,7 +1927,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeProbCreative1 => '「待ち時間」を価値に変えるビジネスを3つ考えよ';
 
   @override
-  String get themeProbCreative2 => '社内の紙をゼロにするには？常識を疑って発想せよ';
+  String get themeProbCreative2 => '自社業務の半分をAIエージェントに任せるなら、まず何から設計するか';
 
   @override
   String get themeProbCreative3 => '競合と全く逆の戦略を取るとしたら何をする？';
@@ -1939,7 +1939,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeProbCreative5 => '自社のサービスを「子ども向け」にリデザインするとしたら？';
 
   @override
-  String get themeProbCreative6 => '予算ゼロで社員のモチベーションを上げる方法を5つ出せ';
+  String get themeProbCreative6 => '予算ゼロで社員の学習意欲を上げる方法を5つ出せ';
 
   @override
   String get themeProbCreative7 => '「失敗したプロジェクト」を資産に変えるアイデアを考えよ';
@@ -1948,7 +1948,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeProbCreative8 => '他業界から1つビジネスモデルを借りてきて、自社に応用せよ';
 
   @override
-  String get themeProbCreative9 => '「通勤時間」を会社の強みに変えるにはどうする？';
+  String get themeProbCreative9 => '人手不足を前提に、サービス品質を落とさず届けるアイデアは？';
 
   @override
   String get themeProbCreative10 => 'もし価格を10倍にするとしたら、何を変える必要があるか？';
@@ -1960,7 +1960,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeProbFermi2 => 'あなたの国にあるオフィス用の椅子の総数は？';
 
   @override
-  String get themeProbFermi3 => '自社の社員が1年間に書くメールの総文字数は？';
+  String get themeProbFermi3 => '自社の社員が1年間に書くメール／チャットの総文字数は？';
 
   @override
   String get themeProbFermi4 => 'あなたの国の首都圏に、信号機はいくつある？';
@@ -1972,7 +1972,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeProbFermi6 => 'あなたの国の小売で1日に廃棄される即食・弁当類は何個？';
 
   @override
-  String get themeProbFermi7 => '自社のオフィスで1年間に使われる電力量はどのくらい？';
+  String get themeProbFermi7 => '自社のオフィス／データ利用で1年間に使われる電力量はどのくらい？';
 
   @override
   String get themeProbFermi8 => 'あなたがよく知る大都市で、タクシーの1日の総走行距離は？';
@@ -1996,7 +1996,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeProbDilemma4 => '短期利益 vs 長期ブランド。トレードオフが生じたときの優先順位は？';
 
   @override
-  String get themeProbDilemma5 => 'チームの仲が良すぎて馴れ合いになっている。どう介入する？';
+  String get themeProbDilemma5 => 'AIで評価や採用を効率化する一方、バイアスが残る可能性がある。どう扱う？';
 
   @override
   String get themeProbDilemma6 => '正直に言うと相手を傷つける。でも黙ると組織が傷つく。どうする？';
@@ -2020,7 +2020,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeSocGeo2 => '関税・貿易戦争は「国を守る手段」か、「世界を貧しくする愚策」か？';
 
   @override
-  String get themeSocGeo3 => '経済安全保障のために、企業はどこまでサプライチェーンを自国回帰すべきか？';
+  String get themeSocGeo3 => '半導体や重要物資の調達を、どこまで「同盟国・友好国」に寄せるべきか？';
 
   @override
   String get themeSocGeo4 => '大規模な地域紛争が長期化すると、グローバルビジネスにどんな影響が続くか？';
@@ -2029,13 +2029,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeSocGeo5 => '「友好国とだけ貿易するフレンドショアリング」は現実的な戦略か？';
 
   @override
-  String get themeSocGeo6 => '中東情勢が不安定なまま続く場合、エネルギーコストに企業はどう備えるか？';
+  String get themeSocGeo6 => 'エネルギーと重要鉱物の供給不安が続くとき、企業はどう備えるか？';
 
   @override
   String get themeSocGeo7 => '国連・WTOへの信頼が崩れたとき、世界秩序はどう維持されるか？';
 
   @override
-  String get themeSocGeo8 => '地政学リスクを「経営課題」として扱えていない企業は生き残れるか？';
+  String get themeSocGeo8 => '防衛・安全保障産業への民間参入は、どこまで社会が受け入れるべきか？';
 
   @override
   String get themeSocGeo9 => 'グローバルサウス（新興国・途上国）の台頭は、世界にとってチャンスか脅威か？';
@@ -2044,52 +2044,52 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeSocGeo10 => '「どの国とも仲良くする」外交戦略は、これからも通用するか？';
 
   @override
-  String get themeSocAiGap1 => 'AIの恩恵を受けるのは結局、お金と技術を持つ国や企業だけではないか？';
+  String get themeSocAiGap1 => 'AIの恩恵は結局、資本と技術を持つ国・企業に集中するのではないか？';
 
   @override
-  String get themeSocAiGap2 => 'AIが意思決定した結果に問題が起きたとき、責任は誰が取るのか？';
+  String get themeSocAiGap2 => 'AIエージェントが業務判断をした結果に問題が起きたとき、責任は誰が取るのか？';
 
   @override
   String get themeSocAiGap3 => '採用・融資・医療診断をAIが決める社会は、公平か？危険か？';
 
   @override
-  String get themeSocAiGap4 => '特定の企業がAIを独占することは、民主主義への脅威になるか？';
+  String get themeSocAiGap4 => '少数企業が基盤AIを握ることは、民主主義への脅威になるか？';
 
   @override
   String get themeSocAiGap5 => '国境を越えて動くAIを誰が規制すべきか？各国政府？国際機関？企業自身？';
 
   @override
-  String get themeSocAiGap6 => 'AIによる雇用喪失に対し、ベーシックインカムは解決策になるか？';
+  String get themeSocAiGap6 => 'ジュニア層の仕事がAIに置き換わるとき、次世代の育成はどう設計すべきか？';
 
   @override
-  String get themeSocAiGap7 => 'AI格差により先進国と途上国の生産性の差が広がることを、誰が止めるべきか？';
+  String get themeSocAiGap7 => 'AIデータセンターの電力・水需要増は、気候目標と両立するか？';
 
   @override
-  String get themeSocAiGap8 => '生成AIで大量の偽情報が拡散する社会で、「本物」をどう見分けるか？';
+  String get themeSocAiGap8 => '生成AIで偽情報が日常化した社会で、「信頼できる情報」はどう作るか？';
 
   @override
-  String get themeSocAiGap9 => 'AIを「兵器」として使う国が増えた場合、国際的なルールは作れるか？';
+  String get themeSocAiGap9 => 'AIを軍事・監視に使う国が増えた場合、国際的なルールは作れるか？';
 
   @override
-  String get themeSocAiGap10 => '10年後、AIが「持てる国」と「持たざる国」の差をどう変えると思うか？';
+  String get themeSocAiGap10 => '10年後、AIが「持てる側」と「持たざる側」の差をどう変えると思うか？';
 
   @override
   String get themeSocClimate1 => '気候変動対策に消極的な国の製品に「炭素関税」をかけることは公平か？';
 
   @override
-  String get themeSocClimate2 => '再生可能エネルギーの供給が少数国に集中しつつある。世界はそれでいいか？';
+  String get themeSocClimate2 => '再エネや蓄電池の供給網が少数国に偏ることは、リスクとして許容できるか？';
 
   @override
   String get themeSocClimate3 => '企業のESGレポートはほとんど「グリーンウォッシュ」だと思うか？';
 
   @override
-  String get themeSocClimate4 => '気候変動で住めなくなった地域からの「気候難民」を、豊かな国はどう受け入れるべきか？';
+  String get themeSocClimate4 => '気候災害で住めなくなった地域からの移住を、豊かな国はどう受け入れるべきか？';
 
   @override
   String get themeSocClimate5 => '経済成長と脱炭素は本当に両立できるか？';
 
   @override
-  String get themeSocClimate6 => '肉食・航空機利用など個人の行動変容で、気候は本当に変わるか？';
+  String get themeSocClimate6 => '緩和（排出削減）と適応（被害軽減）、今の投資配分はどちらに寄せるべきか？';
 
   @override
   String get themeSocClimate7 => '先進国と途上国で、気候変動対策の「責任」は同じであるべきか？';
@@ -2110,19 +2110,19 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeSocDemocracy2 => 'SNSのアルゴリズムは民主主義を壊しているか？それとも強化しているか？';
 
   @override
-  String get themeSocDemocracy3 => '選挙にAIや偽情報が介入した場合、選挙結果は有効か？';
+  String get themeSocDemocracy3 => '選挙にAI生成の偽情報・なりすましが介入した場合、結果は有効か？';
 
   @override
   String get themeSocDemocracy4 => '「強いリーダーシップ」と「独裁」の境界線はどこか？';
 
   @override
-  String get themeSocDemocracy5 => 'フェイクニュースを拡散した人は、法的に罰せられるべきか？';
+  String get themeSocDemocracy5 => '偽情報を意図的に拡散した人は、法的に罰せられるべきか？';
 
   @override
-  String get themeSocDemocracy6 => 'SNSプラットフォームは「言論の場」か、「メディア企業」として規制されるべきか？';
+  String get themeSocDemocracy6 => '巨大プラットフォームは「言論の場」か、「メディア企業」として規制されるべきか？';
 
   @override
-  String get themeSocDemocracy7 => '「エコーチェンバー」から抜け出すために、個人は何ができるか？';
+  String get themeSocDemocracy7 => '「エコーチェンバー」から抜け出すために、個人と制度はそれぞれ何ができるか？';
 
   @override
   String get themeSocDemocracy8 => '世界各地で「エリートへの怒り」が高まっている。その根本原因は何か？';
@@ -2147,7 +2147,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeSocJapanDecline4 => '高齢者医療を現役世代の拠出で支える仕組みは、長期的に持続可能か？';
 
   @override
-  String get themeSocJapanDecline5 => '法定退職年齢を80歳に引き上げる案に、賛成か反対か？';
+  String get themeSocJapanDecline5 => '法定退職年齢を大幅に引き上げる案に、賛成か反対か？';
 
   @override
   String get themeSocJapanDecline6 => '子どもを持たない選択をする人を、社会はどう扱うべきか？';
@@ -2156,10 +2156,10 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeSocJapanDecline7 => '子育て支援や税制優遇は、持たない人にとって公平か？';
 
   @override
-  String get themeSocJapanDecline8 => '介護ロボットが普及しても、家族が担うべきケアは残るか？';
+  String get themeSocJapanDecline8 => '介護・見守りをテクノロジーに任せる社会で、家族の役割はどう変わるか？';
 
   @override
-  String get themeSocJapanDecline9 => '結婚や出産のタイミングに、伝統的な暦や迷信が影響する—無害な文化か、問題か？';
+  String get themeSocJapanDecline9 => '「少なく産んで手厚く育てる」方針は、社会全体として妥当か？';
 
   @override
   String get themeSocJapanDecline10 => 'あなたが80歳のとき、次の世代のためにどんな社会にしていたいか？';
@@ -2190,13 +2190,14 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeSocJapanImmigration8 => '移民をめぐる政治対立が社会を分断する事例から、何を学ぶべきか？';
 
   @override
-  String get themeSocJapanImmigration9 => '外国籍による土地取得を制限することに、賛成か反対か。根拠は？';
+  String get themeSocJapanImmigration9 =>
+      '外国籍による土地・重要インフラ関連の取得を制限することに、賛成か反対か？';
 
   @override
   String get themeSocJapanImmigration10 => '50年後、自国がより多民族化していたとしたら、プラスかリスクか？';
 
   @override
-  String get themeSocJapanWork1 => '週4日労働が標準になったとき、企業と個人はそれぞれ何を変える必要があるか？';
+  String get themeSocJapanWork1 => 'AIで個人の生産性が倍増したとき、評価・報酬・人員配置はどう変えるべきか？';
 
   @override
   String get themeSocJapanWork2 => '大規模な同期採用と長期雇用を前提にしたモデルは、今も通用するか？';
@@ -2205,7 +2206,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeSocJapanWork3 => '成果が同じなら、労働時間が短い人と長い人の評価は同じにすべきか？';
 
   @override
-  String get themeSocJapanWork4 => '副業を全面解禁すると、組織への忠誠や機密管理はどうなるか？';
+  String get themeSocJapanWork4 => '成長分野（AI・半導体・ケアなど）への人材移動を、企業はどこまで支援すべきか？';
 
   @override
   String get themeSocJapanWork5 => '「やりがい搾取」はなぜなくならないのか。誰が変えるべきか？';
@@ -2220,7 +2221,7 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeSocJapanWork8 => 'リモートと出社、協働の質ではどちらが優れているか。誰が決めるべきか？';
 
   @override
-  String get themeSocJapanWork9 => '同僚との業務外の食事・集まりは、労務か文化か。境界線は？';
+  String get themeSocJapanWork9 => '学び直し（リスキリング）の費用と時間は、誰が負担するのが公正か？';
 
   @override
   String get themeSocJapanWork10 => '10年後も、従来型のフルタイム雇用が主流だと思うか？';
@@ -2238,13 +2239,13 @@ class AppLocalizationsJa extends AppLocalizations {
   String get themeSocJapanLocal4 => '住民が極小規模の集落に、都市部と同等の公共サービスを供給し続けるべきか？';
 
   @override
-  String get themeSocJapanLocal5 => '老朽化インフラの安全のための増税に、賛成か反対か？';
+  String get themeSocJapanLocal5 => '老朽化インフラと防災のための負担増に、賛成か反対か？';
 
   @override
   String get themeSocJapanLocal6 => '大都市への人口集中は問題か、効率的な結果か？';
 
   @override
-  String get themeSocJapanLocal7 => '本社機能を中小都市や地方へ移す企業が成功するために必要な条件は？';
+  String get themeSocJapanLocal7 => 'データセンターや再エネ施設の地方立地は、地域にとって好機か負担か？';
 
   @override
   String get themeSocJapanLocal8 => '人口減の地域に「衰退・存続リスク」などのラベルを付けることは、プラスかマイナスか？';

@@ -2,13 +2,13 @@ App Name:
 Talk Shuffle
 
 Subtitle (30 chars max):
-Pick a topic fast
+1:1 & icebreaker prompts
 
 Promotional Text:
-Core modes stay free. Pro unlocks Spark modes, presets, and history sharing. JA & EN.
+For 1:1s and team icebreakers. Core modes free. No account — on-device history.
 
 Description:
-Talk Shuffle helps you choose a conversation topic quickly and naturally.
+Talk Shuffle helps you pick a topic fast for 1:1s, team building, and icebreakers.
 Roll a 3D dice for a random prompt, or use curated card decks designed for work and reflection.
 
 Core modes and prompts stay free. Optional Talk Shuffle Pro unlocks Spark modes (Mashup & Conversation bingo), named preset saves, and text sharing of session history.
@@ -35,7 +35,7 @@ Talk Shuffle works without account registration and does not send personal data 
 (Session history is stored locally. Pro purchases and restores are handled by the App Store.)
 
 Keywords (100 chars max, comma-separated):
-shuffle,icebreaker,team building,conversation,dice,meeting,reflection,1on1,brainstorm
+icebreaker,1on1,team building,conversation,meeting,prompts,topic,facilitation,values
 
 Support URL:
 https://talk-seed.web.app/support.html

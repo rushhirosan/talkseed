@@ -19,8 +19,8 @@
           "ja": "トークシャッフル"
         },
         "headline": {
-          "en": "Pick a topic\nin seconds.",
-          "ja": "話題が\nすぐ決まる"
+          "en": "1:1s &\nicebreakers.",
+          "ja": "1on1と\nアイスブレイク"
         },
         "screenshot": "/screenshots/apple/iphone/{locale}/01.png"
       },
@@ -159,8 +159,8 @@
           "ja": "トークシャッフル"
         },
         "headline": {
-          "en": "Pick a topic\nin seconds.",
-          "ja": "話題が\nすぐ決まる"
+          "en": "1:1s &\nicebreakers.",
+          "ja": "1on1と\nアイスブレイク"
         },
         "screenshot": "/screenshots/apple/ipad/{locale}/01.png"
       },
@@ -285,8 +285,8 @@
         "layout": "feature-graphic",
         "label": {},
         "headline": {
-          "en": "Pick a topic fast.",
-          "ja": "話題がすぐ決まる"
+          "en": "1:1s & icebreakers.",
+          "ja": "1on1とアイスブレイク"
         },
         "screenshot": ""
       }

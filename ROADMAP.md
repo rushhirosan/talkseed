@@ -1,9 +1,10 @@
 # Talk Shuffle — ロードマップ & To-Do
 
 **このファイルが将来の改善・拡張の唯一の To-Do 集約先です。**  
-完了した項目はここから削除する（履歴は git）。新しいタスクはここに追記。
+完了した項目はここから削除する（履歴は git）。新しいタスクはここに追記。  
+配信・店頭・利用・収益の週次進捗は **[GROWTH.md](GROWTH.md)**。
 
-最終更新: 2026-10-30
+最終更新: 2026-11-14
 
 ---
 
@@ -26,23 +27,25 @@
 
 ## いま最優先（Next）
 
-### 1. Google Play 公開（進行中・2026-09-07）
+詳細チェックは **[GROWTH.md](GROWTH.md)**。要約のみ。
 
-手順の正: **[store_assets/GOOGLE_PLAY_LAUNCH.md](store_assets/GOOGLE_PLAY_LAUNCH.md)**
+### 1. 店頭 ASO（進行中・2026-11-14）
 
-- [ ] Create app（`Talk Shuffle` / `com.talkseed.app` / Free）— **フォーム記入中**
-- [ ] ストア掲載・ポリシー・データセーフティ等
-- [ ] AAB（`flutter build appbundle --release`）→ クローズドテスト
-- [ ] テスター 12人以上×14日連続オプトイン（知人なし → 有料テスターサービス想定）
-- [ ] Production Access 申請 → 承認後に本番リリース
-- [ ] Play 側 IAP `talk_shuffle_pro`（Step 2.8）
+- [x] メタデータ TXT を場面寄せに更新（副題・短い説明・キーワード）
+- [ ] ASC / Play Console へ転記して公開
+- [ ] 2週間後に Imp / ページ / DL / CVR を比較
 
-### 2. App Store / その他
+### 2. Google Play
 
-- iOS **2.2.0 (8)** + Pro IAP — 審査状況を確認し、公開後に Step 6.4
-- その後: **Step 5 リリース v3**（マッシュアップ + ビンゴをストア文面・SS に反映）。Pro 価格は日本 ¥300 で確定済み
+本番公開は **済**（日次インストール済み ~5、主に日本）。残作業:
 
-任意: EU トレーダー（DSA）
+- [ ] Play 側 IAP `talk_shuffle_pro`（Step 2.8）— 未確認なら確認
+- 手順控え: [store_assets/GOOGLE_PLAY_LAUNCH.md](store_assets/GOOGLE_PLAY_LAUNCH.md)
+
+### 3. 最初の10人 + 外部誘導
+
+- [ ] 知人ファシリ10人リスト → 1回利用依頼（GROWTH Phase 2）
+- [ ] Solomaker / 記事1本（GROWTH Phase 3）
 
 ---
 
@@ -153,11 +156,13 @@ Step 2 IAP 完了 → ルート A で 2.2.0 提出（審査中）
 
 - [x] App Store — **2.2.0 + Talk Shuffle Pro 提出済**（公開状況は ASC で確認）
 - [ ] 公開後の継続リリース運用
-- [ ] **Google Play** — Create app 進行中 → クローズド 12×14 → Production Access → 本番  
-  手順: [store_assets/GOOGLE_PLAY_LAUNCH.md](store_assets/GOOGLE_PLAY_LAUNCH.md)
-- [ ] メタデータは [store_assets/app_store_metadata_*.txt](store_assets/) / [google_play_metadata_*.txt](store_assets/) を正とする
+- [x] **Google Play** — 本番公開済（2026-11 時点で日次インストール済み ~5）
+- [ ] Play IAP / 掲載の場面寄せ転記 — [GROWTH.md](GROWTH.md)
+- [ ] メタデータは [store_assets/app_store_metadata_*.txt](store_assets/) / [google_play_metadata_*.txt](store_assets/) を正とする（2026-11-14 場面寄せ更新済）
 
 ### 宣伝チャネル
+
+進捗の正は [GROWTH.md](GROWTH.md) Phase 3。
 
 | チャネル | To-Do |
 | --- | --- |
@@ -224,7 +229,8 @@ Step 2 IAP 完了 → ルート A で 2.2.0 提出（審査中）
 
 | ファイル | 用途 |
 | --- | --- |
-| [store_assets/GOOGLE_PLAY_LAUNCH.md](store_assets/GOOGLE_PLAY_LAUNCH.md) | **Play 公開手順・進捗チェックリスト** |
+| [GROWTH.md](GROWTH.md) | **グロース週次・店頭 ASO・ベースライン数字** |
+| [store_assets/GOOGLE_PLAY_LAUNCH.md](store_assets/GOOGLE_PLAY_LAUNCH.md) | Play 公開手順・進捗チェックリスト |
 | [store_assets/IAP_SETUP.md](store_assets/IAP_SETUP.md) | Pro IAP・サンドボックス |
 | [store_assets/FIREBASE_DEPLOY.md](store_assets/FIREBASE_DEPLOY.md) | Web デプロイ |
 | [scripts/release.sh](scripts/release.sh) | リリース前チェック |

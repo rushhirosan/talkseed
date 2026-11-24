@@ -3617,7 +3617,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeProbLogical3.
   ///
   /// In ja, this message translates to:
-  /// **'会議が毎回長引く。根本原因はどこにあるか構造的に分析せよ'**
+  /// **'「AIで効率化した」のに成果が増えない。どこを分解して調べるか'**
   String get themeProbLogical3;
 
   /// No description provided for @themeProbLogical4.
@@ -3671,7 +3671,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeProbCreative2.
   ///
   /// In ja, this message translates to:
-  /// **'社内の紙をゼロにするには？常識を疑って発想せよ'**
+  /// **'自社業務の半分をAIエージェントに任せるなら、まず何から設計するか'**
   String get themeProbCreative2;
 
   /// No description provided for @themeProbCreative3.
@@ -3695,7 +3695,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeProbCreative6.
   ///
   /// In ja, this message translates to:
-  /// **'予算ゼロで社員のモチベーションを上げる方法を5つ出せ'**
+  /// **'予算ゼロで社員の学習意欲を上げる方法を5つ出せ'**
   String get themeProbCreative6;
 
   /// No description provided for @themeProbCreative7.
@@ -3713,7 +3713,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeProbCreative9.
   ///
   /// In ja, this message translates to:
-  /// **'「通勤時間」を会社の強みに変えるにはどうする？'**
+  /// **'人手不足を前提に、サービス品質を落とさず届けるアイデアは？'**
   String get themeProbCreative9;
 
   /// No description provided for @themeProbCreative10.
@@ -3737,7 +3737,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeProbFermi3.
   ///
   /// In ja, this message translates to:
-  /// **'自社の社員が1年間に書くメールの総文字数は？'**
+  /// **'自社の社員が1年間に書くメール／チャットの総文字数は？'**
   String get themeProbFermi3;
 
   /// No description provided for @themeProbFermi4.
@@ -3761,7 +3761,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeProbFermi7.
   ///
   /// In ja, this message translates to:
-  /// **'自社のオフィスで1年間に使われる電力量はどのくらい？'**
+  /// **'自社のオフィス／データ利用で1年間に使われる電力量はどのくらい？'**
   String get themeProbFermi7;
 
   /// No description provided for @themeProbFermi8.
@@ -3809,7 +3809,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeProbDilemma5.
   ///
   /// In ja, this message translates to:
-  /// **'チームの仲が良すぎて馴れ合いになっている。どう介入する？'**
+  /// **'AIで評価や採用を効率化する一方、バイアスが残る可能性がある。どう扱う？'**
   String get themeProbDilemma5;
 
   /// No description provided for @themeProbDilemma6.
@@ -3857,7 +3857,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocGeo3.
   ///
   /// In ja, this message translates to:
-  /// **'経済安全保障のために、企業はどこまでサプライチェーンを自国回帰すべきか？'**
+  /// **'半導体や重要物資の調達を、どこまで「同盟国・友好国」に寄せるべきか？'**
   String get themeSocGeo3;
 
   /// No description provided for @themeSocGeo4.
@@ -3875,7 +3875,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocGeo6.
   ///
   /// In ja, this message translates to:
-  /// **'中東情勢が不安定なまま続く場合、エネルギーコストに企業はどう備えるか？'**
+  /// **'エネルギーと重要鉱物の供給不安が続くとき、企業はどう備えるか？'**
   String get themeSocGeo6;
 
   /// No description provided for @themeSocGeo7.
@@ -3887,7 +3887,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocGeo8.
   ///
   /// In ja, this message translates to:
-  /// **'地政学リスクを「経営課題」として扱えていない企業は生き残れるか？'**
+  /// **'防衛・安全保障産業への民間参入は、どこまで社会が受け入れるべきか？'**
   String get themeSocGeo8;
 
   /// No description provided for @themeSocGeo9.
@@ -3905,13 +3905,13 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocAiGap1.
   ///
   /// In ja, this message translates to:
-  /// **'AIの恩恵を受けるのは結局、お金と技術を持つ国や企業だけではないか？'**
+  /// **'AIの恩恵は結局、資本と技術を持つ国・企業に集中するのではないか？'**
   String get themeSocAiGap1;
 
   /// No description provided for @themeSocAiGap2.
   ///
   /// In ja, this message translates to:
-  /// **'AIが意思決定した結果に問題が起きたとき、責任は誰が取るのか？'**
+  /// **'AIエージェントが業務判断をした結果に問題が起きたとき、責任は誰が取るのか？'**
   String get themeSocAiGap2;
 
   /// No description provided for @themeSocAiGap3.
@@ -3923,7 +3923,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocAiGap4.
   ///
   /// In ja, this message translates to:
-  /// **'特定の企業がAIを独占することは、民主主義への脅威になるか？'**
+  /// **'少数企業が基盤AIを握ることは、民主主義への脅威になるか？'**
   String get themeSocAiGap4;
 
   /// No description provided for @themeSocAiGap5.
@@ -3935,31 +3935,31 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocAiGap6.
   ///
   /// In ja, this message translates to:
-  /// **'AIによる雇用喪失に対し、ベーシックインカムは解決策になるか？'**
+  /// **'ジュニア層の仕事がAIに置き換わるとき、次世代の育成はどう設計すべきか？'**
   String get themeSocAiGap6;
 
   /// No description provided for @themeSocAiGap7.
   ///
   /// In ja, this message translates to:
-  /// **'AI格差により先進国と途上国の生産性の差が広がることを、誰が止めるべきか？'**
+  /// **'AIデータセンターの電力・水需要増は、気候目標と両立するか？'**
   String get themeSocAiGap7;
 
   /// No description provided for @themeSocAiGap8.
   ///
   /// In ja, this message translates to:
-  /// **'生成AIで大量の偽情報が拡散する社会で、「本物」をどう見分けるか？'**
+  /// **'生成AIで偽情報が日常化した社会で、「信頼できる情報」はどう作るか？'**
   String get themeSocAiGap8;
 
   /// No description provided for @themeSocAiGap9.
   ///
   /// In ja, this message translates to:
-  /// **'AIを「兵器」として使う国が増えた場合、国際的なルールは作れるか？'**
+  /// **'AIを軍事・監視に使う国が増えた場合、国際的なルールは作れるか？'**
   String get themeSocAiGap9;
 
   /// No description provided for @themeSocAiGap10.
   ///
   /// In ja, this message translates to:
-  /// **'10年後、AIが「持てる国」と「持たざる国」の差をどう変えると思うか？'**
+  /// **'10年後、AIが「持てる側」と「持たざる側」の差をどう変えると思うか？'**
   String get themeSocAiGap10;
 
   /// No description provided for @themeSocClimate1.
@@ -3971,7 +3971,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocClimate2.
   ///
   /// In ja, this message translates to:
-  /// **'再生可能エネルギーの供給が少数国に集中しつつある。世界はそれでいいか？'**
+  /// **'再エネや蓄電池の供給網が少数国に偏ることは、リスクとして許容できるか？'**
   String get themeSocClimate2;
 
   /// No description provided for @themeSocClimate3.
@@ -3983,7 +3983,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocClimate4.
   ///
   /// In ja, this message translates to:
-  /// **'気候変動で住めなくなった地域からの「気候難民」を、豊かな国はどう受け入れるべきか？'**
+  /// **'気候災害で住めなくなった地域からの移住を、豊かな国はどう受け入れるべきか？'**
   String get themeSocClimate4;
 
   /// No description provided for @themeSocClimate5.
@@ -3995,7 +3995,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocClimate6.
   ///
   /// In ja, this message translates to:
-  /// **'肉食・航空機利用など個人の行動変容で、気候は本当に変わるか？'**
+  /// **'緩和（排出削減）と適応（被害軽減）、今の投資配分はどちらに寄せるべきか？'**
   String get themeSocClimate6;
 
   /// No description provided for @themeSocClimate7.
@@ -4037,7 +4037,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocDemocracy3.
   ///
   /// In ja, this message translates to:
-  /// **'選挙にAIや偽情報が介入した場合、選挙結果は有効か？'**
+  /// **'選挙にAI生成の偽情報・なりすましが介入した場合、結果は有効か？'**
   String get themeSocDemocracy3;
 
   /// No description provided for @themeSocDemocracy4.
@@ -4049,19 +4049,19 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocDemocracy5.
   ///
   /// In ja, this message translates to:
-  /// **'フェイクニュースを拡散した人は、法的に罰せられるべきか？'**
+  /// **'偽情報を意図的に拡散した人は、法的に罰せられるべきか？'**
   String get themeSocDemocracy5;
 
   /// No description provided for @themeSocDemocracy6.
   ///
   /// In ja, this message translates to:
-  /// **'SNSプラットフォームは「言論の場」か、「メディア企業」として規制されるべきか？'**
+  /// **'巨大プラットフォームは「言論の場」か、「メディア企業」として規制されるべきか？'**
   String get themeSocDemocracy6;
 
   /// No description provided for @themeSocDemocracy7.
   ///
   /// In ja, this message translates to:
-  /// **'「エコーチェンバー」から抜け出すために、個人は何ができるか？'**
+  /// **'「エコーチェンバー」から抜け出すために、個人と制度はそれぞれ何ができるか？'**
   String get themeSocDemocracy7;
 
   /// No description provided for @themeSocDemocracy8.
@@ -4109,7 +4109,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocJapanDecline5.
   ///
   /// In ja, this message translates to:
-  /// **'法定退職年齢を80歳に引き上げる案に、賛成か反対か？'**
+  /// **'法定退職年齢を大幅に引き上げる案に、賛成か反対か？'**
   String get themeSocJapanDecline5;
 
   /// No description provided for @themeSocJapanDecline6.
@@ -4127,13 +4127,13 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocJapanDecline8.
   ///
   /// In ja, this message translates to:
-  /// **'介護ロボットが普及しても、家族が担うべきケアは残るか？'**
+  /// **'介護・見守りをテクノロジーに任せる社会で、家族の役割はどう変わるか？'**
   String get themeSocJapanDecline8;
 
   /// No description provided for @themeSocJapanDecline9.
   ///
   /// In ja, this message translates to:
-  /// **'結婚や出産のタイミングに、伝統的な暦や迷信が影響する—無害な文化か、問題か？'**
+  /// **'「少なく産んで手厚く育てる」方針は、社会全体として妥当か？'**
   String get themeSocJapanDecline9;
 
   /// No description provided for @themeSocJapanDecline10.
@@ -4193,7 +4193,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocJapanImmigration9.
   ///
   /// In ja, this message translates to:
-  /// **'外国籍による土地取得を制限することに、賛成か反対か。根拠は？'**
+  /// **'外国籍による土地・重要インフラ関連の取得を制限することに、賛成か反対か？'**
   String get themeSocJapanImmigration9;
 
   /// No description provided for @themeSocJapanImmigration10.
@@ -4205,7 +4205,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocJapanWork1.
   ///
   /// In ja, this message translates to:
-  /// **'週4日労働が標準になったとき、企業と個人はそれぞれ何を変える必要があるか？'**
+  /// **'AIで個人の生産性が倍増したとき、評価・報酬・人員配置はどう変えるべきか？'**
   String get themeSocJapanWork1;
 
   /// No description provided for @themeSocJapanWork2.
@@ -4223,7 +4223,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocJapanWork4.
   ///
   /// In ja, this message translates to:
-  /// **'副業を全面解禁すると、組織への忠誠や機密管理はどうなるか？'**
+  /// **'成長分野（AI・半導体・ケアなど）への人材移動を、企業はどこまで支援すべきか？'**
   String get themeSocJapanWork4;
 
   /// No description provided for @themeSocJapanWork5.
@@ -4253,7 +4253,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocJapanWork9.
   ///
   /// In ja, this message translates to:
-  /// **'同僚との業務外の食事・集まりは、労務か文化か。境界線は？'**
+  /// **'学び直し（リスキリング）の費用と時間は、誰が負担するのが公正か？'**
   String get themeSocJapanWork9;
 
   /// No description provided for @themeSocJapanWork10.
@@ -4289,7 +4289,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocJapanLocal5.
   ///
   /// In ja, this message translates to:
-  /// **'老朽化インフラの安全のための増税に、賛成か反対か？'**
+  /// **'老朽化インフラと防災のための負担増に、賛成か反対か？'**
   String get themeSocJapanLocal5;
 
   /// No description provided for @themeSocJapanLocal6.
@@ -4301,7 +4301,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeSocJapanLocal7.
   ///
   /// In ja, this message translates to:
-  /// **'本社機能を中小都市や地方へ移す企業が成功するために必要な条件は？'**
+  /// **'データセンターや再エネ施設の地方立地は、地域にとって好機か負担か？'**
   String get themeSocJapanLocal7;
 
   /// No description provided for @themeSocJapanLocal8.

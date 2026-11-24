@@ -1957,7 +1957,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeProbLogical3 =>
-      'Meetings always run long. Analyze the root cause structurally.';
+      'You \"efficientized with AI,\" but outcomes didn\'t improve. What would you break down and investigate?';
 
   @override
   String get themeProbLogical4 =>
@@ -1993,7 +1993,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeProbCreative2 =>
-      'How can you eliminate paper usage in the company? Challenge common assumptions.';
+      'If AI agents handled half of your company\'s work, what would you redesign first?';
 
   @override
   String get themeProbCreative3 =>
@@ -2009,7 +2009,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeProbCreative6 =>
-      'List five ways to increase employee motivation with zero budget.';
+      'List five zero-budget ways to raise employees\' appetite to learn.';
 
   @override
   String get themeProbCreative7 =>
@@ -2021,7 +2021,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeProbCreative9 =>
-      'How can commute time become a company strength?';
+      'Assuming chronic labor shortages, how do you keep service quality without more headcount?';
 
   @override
   String get themeProbCreative10 =>
@@ -2036,7 +2036,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeProbFermi3 =>
-      'How many total characters are written in employee emails in one year at your company?';
+      'How many total characters are written in employee emails/chats in one year at your company?';
 
   @override
   String get themeProbFermi4 =>
@@ -2052,7 +2052,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeProbFermi7 =>
-      'How much electricity is used in your office in one year?';
+      'How much electricity is used in one year by your office and its data usage?';
 
   @override
   String get themeProbFermi8 =>
@@ -2084,7 +2084,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeProbDilemma5 =>
-      'The team gets along too well and becomes complacent. How do you intervene?';
+      'AI can speed up evaluation and hiring, but bias may remain. How do you handle that?';
 
   @override
   String get themeProbDilemma6 =>
@@ -2116,7 +2116,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocGeo3 =>
-      'For economic security, how far should firms reshore or diversify supply chains?';
+      'How far should semiconductor and critical-materials sourcing shift toward allies and partners?';
 
   @override
   String get themeSocGeo4 =>
@@ -2128,19 +2128,19 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocGeo6 =>
-      'If energy-producing regions stay unstable, how should firms plan for cost shocks?';
+      'When energy and critical-mineral supply stays uncertain, how should firms prepare?';
 
   @override
   String get themeSocGeo7 =>
-      'If trust in global institutions weakens, what upholds international order?';
+      'If trust in the UN and WTO weakens, what upholds international order?';
 
   @override
   String get themeSocGeo8 =>
-      'Can companies survive without treating geopolitics as a leadership issue?';
+      'How far should society accept private-sector entry into defense and security industries?';
 
   @override
   String get themeSocGeo9 =>
-      'Is the rise of emerging economies a chance or a threat for the world?';
+      'Is the rise of the Global South a chance or a threat for the world?';
 
   @override
   String get themeSocGeo10 =>
@@ -2148,11 +2148,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocAiGap1 =>
-      'Will AI benefits flow mainly to countries and firms that already have capital and tech?';
+      'Will AI benefits concentrate in countries and firms that already hold capital and tech?';
 
   @override
   String get themeSocAiGap2 =>
-      'When an AI-driven decision causes harm, who should be accountable?';
+      'When an AI agent makes a work decision that causes harm, who should be accountable?';
 
   @override
   String get themeSocAiGap3 =>
@@ -2160,7 +2160,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocAiGap4 =>
-      'Could a few firms controlling AI become a threat to democracy?';
+      'Could a few firms controlling foundation AI become a threat to democracy?';
 
   @override
   String get themeSocAiGap5 =>
@@ -2168,23 +2168,23 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocAiGap6 =>
-      'For job losses driven by AI, is universal basic income a real solution?';
+      'If junior work is automated by AI, how should societies design the next generation\'s skill path?';
 
   @override
   String get themeSocAiGap7 =>
-      'As AI widens productivity gaps between rich and poor countries, who should act?';
+      'Can rising power and water demand from AI data centers coexist with climate goals?';
 
   @override
   String get themeSocAiGap8 =>
-      'In a world of AI-generated misinformation, how do we tell what\'s real?';
+      'When AI-generated misinformation is everyday, how do we create trustworthy information?';
 
   @override
   String get themeSocAiGap9 =>
-      'If more countries weaponize AI, can international rules still be built?';
+      'If more countries use AI for military and surveillance, can international rules still be built?';
 
   @override
   String get themeSocAiGap10 =>
-      'In 10 years, how will the gap between AI-rich and AI-poor places change?';
+      'In 10 years, how will the gap between those with AI and those without change?';
 
   @override
   String get themeSocClimate1 =>
@@ -2192,7 +2192,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocClimate2 =>
-      'If one country leads renewable supply chains, is the world comfortable with that concentration?';
+      'Is concentration of renewable and battery supply chains in a few countries an acceptable risk?';
 
   @override
   String get themeSocClimate3 =>
@@ -2200,7 +2200,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocClimate4 =>
-      'How should wealthier countries receive people displaced by climate impacts?';
+      'How should wealthier countries receive people displaced by climate disasters?';
 
   @override
   String get themeSocClimate5 =>
@@ -2208,7 +2208,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocClimate6 =>
-      'Can individual choices (diet, flying, etc.) materially change the climate?';
+      'Mitigation vs adaptation: where should today\'s investment lean more?';
 
   @override
   String get themeSocClimate7 =>
@@ -2235,7 +2235,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocDemocracy3 =>
-      'If AI or disinformation skews an election, is the result still legitimate?';
+      'If AI-generated fakes and impersonation skew an election, is the result still legitimate?';
 
   @override
   String get themeSocDemocracy4 =>
@@ -2243,15 +2243,15 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocDemocracy5 =>
-      'Should people who spread deliberate falsehoods face legal penalties?';
+      'Should people who deliberately spread falsehoods face legal penalties?';
 
   @override
   String get themeSocDemocracy6 =>
-      'Are social platforms public speech spaces—or media companies that need regulation?';
+      'Are giant platforms public speech spaces—or media companies that need regulation?';
 
   @override
   String get themeSocDemocracy7 =>
-      'What can individuals do to escape echo chambers?';
+      'What can individuals and institutions each do to escape echo chambers?';
 
   @override
   String get themeSocDemocracy8 =>
@@ -2283,11 +2283,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocJapanDecline5 =>
-      'Raising the statutory retirement age to 80: support or oppose—and why?';
+      'Raising the statutory retirement age substantially: support or oppose—and why?';
 
   @override
   String get themeSocJapanDecline6 =>
-      'How should society treat people who choose not to have children—neutrally, supportively, or with concern?';
+      'How should society treat people who choose not to have children?';
 
   @override
   String get themeSocJapanDecline7 =>
@@ -2295,11 +2295,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocJapanDecline8 =>
-      'If robots handle most elder care, where (if anywhere) should families still step in personally?';
+      'If care and monitoring shift to technology, how does the family\'s role change?';
 
   @override
   String get themeSocJapanDecline9 =>
-      'When calendar superstitions shape marriage or birth timing, is that harmless tradition or a problem?';
+      'Is \"have fewer children, raise them with more support\" a sound society-wide approach?';
 
   @override
   String get themeSocJapanDecline10 =>
@@ -2323,15 +2323,15 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocJapanImmigration5 =>
-      'If immigration rises to offset low birth rates, how does national identity change—and is that avoidable?';
+      'If immigration rises to offset low birth rates, how does national identity change?';
 
   @override
   String get themeSocJapanImmigration6 =>
-      'What does \"national character\" mean today—preserve it, evolve it, or retire the idea?';
+      'What does \"national character\" mean today—preserve it or update it?';
 
   @override
   String get themeSocJapanImmigration7 =>
-      'What helps multicultural teams actually work together—not just get hired?';
+      'What institutions and culture make multicultural teams actually work?';
 
   @override
   String get themeSocJapanImmigration8 =>
@@ -2339,7 +2339,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocJapanImmigration9 =>
-      'Restricting land purchases by non-citizens: support or oppose—and on what principle?';
+      'Restricting non-citizen purchases of land and critical infrastructure: support or oppose?';
 
   @override
   String get themeSocJapanImmigration10 =>
@@ -2347,7 +2347,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocJapanWork1 =>
-      'If four-day weeks became the norm, what must employers and workers each change?';
+      'If AI doubles individual productivity, how should evaluation, pay, and staffing change?';
 
   @override
   String get themeSocJapanWork2 =>
@@ -2359,7 +2359,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocJapanWork4 =>
-      'If everyone can moonlight openly, does organizational loyalty still matter—and how should rules adapt?';
+      'How far should firms support talent moves into growth fields like AI, semiconductors, and care?';
 
   @override
   String get themeSocJapanWork5 =>
@@ -2379,7 +2379,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocJapanWork9 =>
-      'After-work socializing with colleagues: work, culture, or a gray zone—and where should the line be?';
+      'Who should fairly bear the cost and time of reskilling—employer, worker, or both?';
 
   @override
   String get themeSocJapanWork10 =>
@@ -2399,11 +2399,11 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocJapanLocal4 =>
-      'Should micro-communities of under ~100 people get the same service bundle as large cities?';
+      'Should micro-communities get the same public-service bundle as large cities?';
 
   @override
   String get themeSocJapanLocal5 =>
-      'Pay higher taxes to keep aging infrastructure safe—worth it where you live?';
+      'Higher public burden for aging infrastructure and disaster resilience—support or oppose?';
 
   @override
   String get themeSocJapanLocal6 =>
@@ -2411,7 +2411,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get themeSocJapanLocal7 =>
-      'For headquarters moves to smaller cities, what must be true for them to succeed at scale?';
+      'Are data centers and renewable facilities in regional areas an opportunity or a burden?';
 
   @override
   String get themeSocJapanLocal8 =>

@@ -556,6 +556,23 @@ class _ValueCardPageState extends State<ValueCardPage> {
           buildDefaultDragHandles: false,
           itemCount: cards.length,
           onReorder: _onReorderRanking,
+          // デフォルト Material の白 surface を消し、ダークUIに合わせる
+          proxyDecorator: (child, index, animation) {
+            return AnimatedBuilder(
+              animation: animation,
+              builder: (context, child) {
+                final t = Curves.easeInOut.transform(animation.value);
+                return Material(
+                  elevation: 6 * t,
+                  color: Colors.transparent,
+                  shadowColor: Colors.black54,
+                  borderRadius: BorderRadius.circular(12),
+                  child: child,
+                );
+              },
+              child: child,
+            );
+          },
           itemBuilder: (context, index) {
             final rank = index + 1;
             final isLast = index == cards.length - 1;

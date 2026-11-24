@@ -2,10 +2,10 @@ App Name:
 Talk Shuffle
 
 Short description (80 chars max):
-Core modes free. Pro: Spark modes, presets, history share.
+Pick 1:1 & icebreaker topics fast with 3D dice and card decks.
 
 Full description:
-Talk Shuffle helps you choose a conversation topic quickly and naturally.
+Talk Shuffle helps you pick a topic fast for 1:1s, team building, and icebreakers.
 Roll a 3D dice for a random prompt, or use curated card decks for work and reflection.
 
 Core modes and prompts stay free. Optional Talk Shuffle Pro unlocks Spark modes (Mashup & Conversation bingo), named preset saves, and text sharing of session history.

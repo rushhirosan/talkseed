@@ -1,13 +1,15 @@
-shuffle
-team building
 icebreaker
-dice
-conversation prompts
-meeting
 1on1
-reflection
+team building
+conversation
+meeting
+prompts
+topic
+facilitation
+values
+dice
 brainstorming
 small talk
 cards
-values
 self reflection
+reflection
