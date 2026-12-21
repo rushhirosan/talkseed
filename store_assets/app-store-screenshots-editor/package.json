@@ -7,7 +7,10 @@
     "build": "next build",
     "start": "next start",
     "sync": "./scripts/sync-source-screenshots.sh",
-    "export:solomaker": "node scripts/export-solomaker-bundle.mjs"
+    "export:solomaker": "node scripts/export-solomaker-bundle.mjs",
+    "export:asc": "node scripts/export-app-store-bundle.mjs",
+    "export:asc:ipad": "DEVICE=ipad node scripts/export-app-store-bundle.mjs",
+    "export:universal": "node scripts/export-universal-creative.mjs"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.1.0",

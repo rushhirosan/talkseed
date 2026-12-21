@@ -44,11 +44,12 @@ Privacy Policy URL:
 https://talk-seed.web.app/privacy.html
 
 What's New (4000 chars max):
-Spark modes are now included with Talk Shuffle Pro.
+Updated prompts and polish for smoother 1:1s and meetings.
 
-• Core modes (dice, values, group discussion, 1:1) stay free
-• Pro: Mashup and Conversation bingo (Spark modes)
-• Pro: named presets and session history sharing
-• Restore purchases if you already own Pro
+• Refreshed group-discussion prompts
+• Improved value-card ranking drag
+• Clearer dice CTA and tips
+• Stability fixes for Spark modes (Mashup & bingo)
+• Core modes stay free (Pro: Spark modes, presets, history share)
 
-See the App Store for current pricing.
+Great for 1:1s and icebreakers — reviews help a lot.

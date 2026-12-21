@@ -19,8 +19,8 @@
           "ja": "トークシャッフル"
         },
         "headline": {
-          "en": "1:1s &\nicebreakers.",
-          "ja": "1on1と\nアイスブレイク"
+          "en": "A conversation\nstarter is set.",
+          "ja": "会話のきっかけが\n決まる"
         },
         "screenshot": "/screenshots/apple/iphone/{locale}/01.png"
       },
@@ -32,8 +32,8 @@
           "ja": "3Dサイコロ"
         },
         "headline": {
-          "en": "Roll for your\nnext prompt.",
-          "ja": "サイコロで\nテーマ決定"
+          "en": "Pick a topic\nwith 3D dice.",
+          "ja": "お題を\nサイコロで即決定"
         },
         "screenshot": "/screenshots/apple/iphone/{locale}/02.png"
       },
@@ -41,54 +41,54 @@
         "id": "s_mphnig7x_2",
         "layout": "device-bottom",
         "label": {
-          "en": "SESSION",
-          "ja": "セッション"
+          "en": "1:1",
+          "ja": "1on1"
         },
         "headline": {
-          "en": "Set players\nand timer.",
-          "ja": "人数とタイマー\nを設定"
+          "en": "Prompts\nfor 1:1s.",
+          "ja": "1on1の\nきっかけに"
         },
-        "screenshot": "/screenshots/apple/iphone/{locale}/03.png"
+        "screenshot": "/screenshots/apple/iphone/{locale}/07.png"
       },
       {
         "id": "s_mphnig7x_3",
         "layout": "device-top",
         "label": {
-          "en": "VALUE CARDS",
-          "ja": "価値観カード"
+          "en": "TEAMS",
+          "ja": "チーム"
         },
         "headline": {
-          "en": "Share values\nthrough play.",
-          "ja": "価値観を\n共有する"
+          "en": "Icebreakers\nfor teams.",
+          "ja": "チームの\nアイスブレイクに"
         },
-        "screenshot": "/screenshots/apple/iphone/{locale}/04.png",
+        "screenshot": "/screenshots/apple/iphone/{locale}/05.png",
         "inverted": true
       },
       {
         "id": "s_mphnig7x_4",
         "layout": "device-bottom",
         "label": {
-          "en": "GROUP TALK",
-          "ja": "グループ"
+          "en": "PRIVACY",
+          "ja": "プライバシー"
         },
         "headline": {
-          "en": "Prompt cards\nfor teams.",
-          "ja": "チーム向け\nプロンプト"
+          "en": "No account.\nOn-device history.",
+          "ja": "アカウント登録不要。\n履歴は端末だけ"
         },
-        "screenshot": "/screenshots/apple/iphone/{locale}/05.png"
+        "screenshot": "/screenshots/apple/iphone/{locale}/06.png"
       },
       {
         "id": "s_mphnig7x_5",
         "layout": "device-bottom",
         "label": {
-          "en": "HISTORY",
-          "ja": "履歴"
+          "en": "SESSION",
+          "ja": "セッション"
         },
         "headline": {
-          "en": "Sessions stay\non your device.",
-          "ja": "履歴は端末内\nに保存"
+          "en": "Players and timer\nready to go.",
+          "ja": "人数とタイマーで\n進行"
         },
-        "screenshot": "/screenshots/apple/iphone/{locale}/06.png"
+        "screenshot": "/screenshots/apple/iphone/{locale}/03.png"
       }
     ],
     "android": [
@@ -96,58 +96,67 @@
         "id": "s_mphnig7x_6",
         "layout": "hero",
         "label": {
-          "en": "MEET YOUR APP"
+          "en": "TALK SHUFFLE",
+          "ja": "トークシャッフル"
         },
         "headline": {
-          "en": "Sell one\nidea per slide."
+          "en": "A conversation\nstarter is set.",
+          "ja": "会話のきっかけが\n決まる"
         },
-        "screenshot": ""
+        "screenshot": "/screenshots/apple/iphone/{locale}/01.png"
       },
       {
         "id": "s_mphnig7x_7",
         "layout": "device-bottom",
         "label": {
-          "en": "FEATURE 01"
+          "en": "3D DICE",
+          "ja": "3Dサイコロ"
         },
         "headline": {
-          "en": "Your headline\nlives here."
+          "en": "Pick a topic\nwith 3D dice.",
+          "ja": "お題を\nサイコロで即決定"
         },
-        "screenshot": ""
+        "screenshot": "/screenshots/apple/iphone/{locale}/02.png"
       },
       {
         "id": "s_mphnig7x_8",
-        "layout": "two-devices",
+        "layout": "device-bottom",
         "label": {
-          "en": "FEATURE 02"
+          "en": "1:1",
+          "ja": "1on1"
         },
         "headline": {
-          "en": "Show two\nscreens at once."
+          "en": "Prompts\nfor 1:1s.",
+          "ja": "1on1の\nきっかけに"
         },
-        "screenshot": "",
-        "screenshotSecondary": ""
+        "screenshot": "/screenshots/apple/iphone/{locale}/07.png"
       },
       {
         "id": "s_mphnig7x_9",
         "layout": "device-top",
         "label": {
-          "en": "FEATURE 03"
+          "en": "TEAMS",
+          "ja": "チーム"
         },
         "headline": {
-          "en": "Flip the contrast\nfor visual rhythm."
+          "en": "Icebreakers\nfor teams.",
+          "ja": "チームの\nアイスブレイクに"
         },
-        "screenshot": "",
+        "screenshot": "/screenshots/apple/iphone/{locale}/05.png",
         "inverted": true
       },
       {
         "id": "s_mphnig7x_a",
-        "layout": "no-device",
+        "layout": "device-bottom",
         "label": {
-          "en": "MORE"
+          "en": "PRIVACY",
+          "ja": "プライバシー"
         },
         "headline": {
-          "en": "And so\nmuch more."
+          "en": "No account.\nOn-device history.",
+          "ja": "アカウント登録不要。\n履歴は端末だけ"
         },
-        "screenshot": ""
+        "screenshot": "/screenshots/apple/iphone/{locale}/06.png"
       }
     ],
     "ipad": [
@@ -159,8 +168,8 @@
           "ja": "トークシャッフル"
         },
         "headline": {
-          "en": "1:1s &\nicebreakers.",
-          "ja": "1on1と\nアイスブレイク"
+          "en": "A conversation\nstarter is set.",
+          "ja": "会話のきっかけが\n決まる"
         },
         "screenshot": "/screenshots/apple/ipad/{locale}/01.png"
       },
@@ -172,8 +181,8 @@
           "ja": "3Dサイコロ"
         },
         "headline": {
-          "en": "Roll for your\nnext prompt.",
-          "ja": "サイコロで\nテーマ決定"
+          "en": "Pick a topic\nwith 3D dice.",
+          "ja": "お題を\nサイコロで即決定"
         },
         "screenshot": "/screenshots/apple/ipad/{locale}/02.png"
       },
@@ -181,54 +190,54 @@
         "id": "s_mphnig7x_d",
         "layout": "device-bottom",
         "label": {
-          "en": "VALUE CARDS",
-          "ja": "価値観カード"
+          "en": "1:1",
+          "ja": "1on1"
         },
         "headline": {
-          "en": "Rank and share\nwhat matters.",
-          "ja": "大切な価値観を\n並べる"
+          "en": "Prompts\nfor 1:1s.",
+          "ja": "1on1の\nきっかけに"
         },
-        "screenshot": "/screenshots/apple/ipad/{locale}/03.png"
+        "screenshot": "/screenshots/apple/ipad/{locale}/07.png"
       },
       {
         "id": "s_mphnig7x_e",
         "layout": "device-top",
         "label": {
-          "en": "SESSION",
-          "ja": "セッション"
+          "en": "TEAMS",
+          "ja": "チーム"
         },
         "headline": {
-          "en": "Set players\nand timer.",
-          "ja": "人数とタイマー\nを設定"
+          "en": "Icebreakers\nfor teams.",
+          "ja": "チームの\nアイスブレイクに"
         },
-        "screenshot": "/screenshots/apple/ipad/{locale}/04.png",
+        "screenshot": "/screenshots/apple/ipad/{locale}/05.png",
         "inverted": true
       },
       {
         "id": "s_mphnig7x_f",
         "layout": "device-bottom",
         "label": {
-          "en": "GROUP TALK",
-          "ja": "グループ"
+          "en": "PRIVACY",
+          "ja": "プライバシー"
         },
         "headline": {
-          "en": "Prompt cards\nfor teams.",
-          "ja": "チーム向け\nプロンプト"
+          "en": "No account.\nOn-device history.",
+          "ja": "アカウント登録不要。\n履歴は端末だけ"
         },
-        "screenshot": "/screenshots/apple/ipad/{locale}/05.png"
+        "screenshot": "/screenshots/apple/ipad/{locale}/06.png"
       },
       {
         "id": "s_mphnig7x_g",
         "layout": "device-bottom",
         "label": {
-          "en": "HISTORY",
-          "ja": "履歴"
+          "en": "SESSION",
+          "ja": "セッション"
         },
         "headline": {
-          "en": "Sessions stay\non your device.",
-          "ja": "履歴は端末内\nに保存"
+          "en": "Players and timer\nready to go.",
+          "ja": "人数とタイマーで\n進行"
         },
-        "screenshot": "/screenshots/apple/ipad/{locale}/06.png"
+        "screenshot": "/screenshots/apple/ipad/{locale}/04.png"
       }
     ],
     "android-7": [
@@ -236,23 +245,14 @@
         "id": "s_mphnig7x_h",
         "layout": "hero",
         "label": {
-          "en": "MEET YOUR APP"
+          "en": "TALK SHUFFLE",
+          "ja": "トークシャッフル"
         },
         "headline": {
-          "en": "Pocket-sized\npower."
+          "en": "A conversation\nstarter is set.",
+          "ja": "会話のきっかけが\n決まる"
         },
-        "screenshot": ""
-      },
-      {
-        "id": "s_mphnig7x_i",
-        "layout": "split-landscape",
-        "label": {
-          "en": "FEATURE 01"
-        },
-        "headline": {
-          "en": "Wide canvas,\nbigger ideas."
-        },
-        "screenshot": ""
+        "screenshot": "/screenshots/apple/iphone/{locale}/01.png"
       }
     ],
     "android-10": [
@@ -260,23 +260,14 @@
         "id": "s_mphnig7x_j",
         "layout": "hero",
         "label": {
-          "en": "MEET YOUR APP"
+          "en": "TALK SHUFFLE",
+          "ja": "トークシャッフル"
         },
         "headline": {
-          "en": "Made for\nthe big screen."
+          "en": "A conversation\nstarter is set.",
+          "ja": "会話のきっかけが\n決まる"
         },
-        "screenshot": ""
-      },
-      {
-        "id": "s_mphnig7x_k",
-        "layout": "split-landscape",
-        "label": {
-          "en": "FEATURE 01"
-        },
-        "headline": {
-          "en": "Wide canvas,\nbigger ideas."
-        },
-        "screenshot": ""
+        "screenshot": "/screenshots/apple/iphone/{locale}/01.png"
       }
     ],
     "feature-graphic": [
