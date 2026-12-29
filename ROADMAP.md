@@ -34,6 +34,9 @@
 - [x] メタデータ TXT を場面寄せに更新（副題・短い説明・キーワード）
 - [ ] ASC / Play Console へ転記して公開
 - [ ] 2週間後に Imp / ページ / DL / CVR を比較
+- [x] 集客分析用の独立 Python ツールを実装し、模擬データで検証
+- [x] 初回 Gmail 認証コマンド `gmail-auth` を追加
+- [ ] 確認後に Secrets 設定、iOS ONGOING / ONE_TIME_SNAPSHOT 作成、Gmail Production 確認、実メール送信を行う
 
 ### 2. Google Play
 
@@ -230,6 +233,7 @@ Step 2 IAP 完了 → ルート A で 2.2.0 提出（審査中）
 | ファイル | 用途 |
 | --- | --- |
 | [GROWTH.md](GROWTH.md) | **グロース週次・店頭 ASO・ベースライン数字** |
+| [tools/analytics/README.md](tools/analytics/README.md) | ストア集客の独立集計ツール |
 | [store_assets/GOOGLE_PLAY_LAUNCH.md](store_assets/GOOGLE_PLAY_LAUNCH.md) | Play 公開手順・進捗チェックリスト |
 | [store_assets/IAP_SETUP.md](store_assets/IAP_SETUP.md) | Pro IAP・サンドボックス |
 | [store_assets/FIREBASE_DEPLOY.md](store_assets/FIREBASE_DEPLOY.md) | Web デプロイ |

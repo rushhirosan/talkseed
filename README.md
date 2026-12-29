@@ -4,6 +4,8 @@
 
 **将来の改善・To-Do:** [ROADMAP.md](ROADMAP.md)
 
+**集客分析ツール:** [tools/analytics/README.md](tools/analytics/README.md)
+
 ## Getting Started
 
 ```bash

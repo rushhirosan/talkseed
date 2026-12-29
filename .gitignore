@@ -55,3 +55,11 @@ store_assets/app-store-screenshots-editor/.next/
 /android/key.properties
 /android/*.jks
 /android/*.keystore
+
+# Talk Shuffle analytics tool
+tools/analytics/.venv/
+tools/analytics/data/
+tools/analytics/.env
+tools/analytics/**/*.pyc
+tools/analytics/.pytest_cache/
+tools/analytics/**/client_secret*.json
