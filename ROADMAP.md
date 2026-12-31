@@ -36,7 +36,8 @@
 - [ ] 2週間後に Imp / ページ / DL / CVR を比較
 - [x] 集客分析用の独立 Python ツールを実装し、模擬データで検証
 - [x] 初回 Gmail 認証コマンド `gmail-auth` を追加
-- [ ] 確認後に Secrets 設定、iOS ONGOING / ONE_TIME_SNAPSHOT 作成、Gmail Production 確認、実メール送信を行う
+- [x] Secrets 設定と iOS ONGOING / ONE_TIME_SNAPSHOT 作成
+- [ ] 実データ取得の確認と初回週次メール送信
 
 ### 2. Google Play
 

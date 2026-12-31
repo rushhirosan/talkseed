@@ -2,7 +2,7 @@
 
 iOS / Android のストア集客データを取得し、定義差を保ったまま JSON に集計する独立ツールです。Flutter の iOS・Android・Web 本体は変更しません。
 
-この段階では実アカウントの権限変更、API キー発行、実メール送信、デプロイは行っていません。模擬データとモック API で検証済みです。
+運用に必要な Secrets は GitHub に置き、日次取得と日曜送信は GitHub Actions で行います。集計データは `data/` と Actions artifact に残します。
 
 ## できること
 
@@ -91,7 +91,7 @@ iOS / Android のストア集客データを取得し、定義差を保ったま
 | `ASC_ADMIN_KEY_ID` | Admin ロールの Key ID | 初回 `bootstrap-ios` のみ |
 | `ASC_ADMIN_PRIVATE_KEY` | Admin の `.p8` 秘密鍵本文 | 初回 `bootstrap-ios` のみ |
 | `ASC_ADMIN_ISSUER_ID` | Admin の Issuer。省略時は `ASC_ISSUER_ID` | 初回のみ |
-| `PLAY_GCS_BUCKET` | `pubsite_prod_rev_...` | 日次取得 |
+| `PLAY_GCS_BUCKET` | Play Console のレポート用 bucket 名 | 日次取得 |
 | `PLAY_SERVICE_ACCOUNT_JSON` | Play レポート閲覧用 service account JSON 本文 | 日次取得 |
 | `GMAIL_CLIENT_ID` | Gmail 送信用 OAuth クライアント ID | 週次送信 |
 | `GMAIL_CLIENT_SECRET` | 同上の client secret | 週次送信 |
@@ -99,9 +99,9 @@ iOS / Android のストア集客データを取得し、定義差を保ったま
 
 定期実行に Admin キーは使いません。Admin は ONGOING 要求の作成と、`stoppedDueToInactivity` からの再開だけです。
 
-## 初回セットアップ（確認後に実施）
+## 初回セットアップ
 
-まだ実施しないでください。手順だけ先に置きます。
+再発行や権限の付け直しが必要なときの手順です。日次運用では繰り返しません。
 
 ### 1. iOS
 
@@ -122,10 +122,11 @@ PYTHONPATH=src python -m talk_shuffle_analytics bootstrap-ios
 
 ### 2. Android
 
-1. Play Console のレポート画面で Cloud Storage URI（`pubsite_prod_rev_...`）を控える。
-2. Google Cloud で service account を作り、Play Console の Users and permissions に追加する。
-3. 統計レポート閲覧に必要な権限を付ける。金融レポート権限は不要です。
+1. Play Console のレポート画面で Cloud Storage URI を控える。bucket 名は `pubsite_prod_...` または `pubsite_prod_rev_...`。`gs://` や `/stats/...` は付けない。
+2. Google Cloud で読み取り用の service account を作り、Play Console の Users and permissions にアカウント全体で追加する。
+3. アプリ情報の表示と一括レポートのダウンロード（読み取り専用）を付ける。金融レポート権限は不要です。
 4. JSON キー本文を `PLAY_SERVICE_ACCOUNT_JSON` に入れる。ファイルとしては置かない。
+5. 招待直後は、権限がレポート bucket に届くまで時間がかかることがあります。
 
 ### 3. Gmail
 
@@ -199,7 +200,7 @@ PYTHONPATH=src python -m talk_shuffle_analytics --as-of 2026-12-28 run --mock --
 # テスト
 pytest
 
-# 実データ取得（Secrets 設定後）
+# 実データ取得
 PYTHONPATH=src python -m talk_shuffle_analytics fetch
 PYTHONPATH=src python -m talk_shuffle_analytics aggregate
 PYTHONPATH=src python -m talk_shuffle_analytics send --dry-run
@@ -214,8 +215,8 @@ PYTHONPATH=src python -m talk_shuffle_analytics weekly
 
 `.github/workflows/talk-shuffle-analytics.yml`
 
-- 毎日 18:00 UTC: 取得と集計。`--dry-run` なのでメールしない
-- 日曜 01:00 UTC: 取得・集計・送信
+- 毎日 18:00 UTC（翌 03:00 JST）: 取得と集計。メールは送らない
+- 日曜 01:00 UTC（10:00 JST）: 取得・集計・送信
 - 手動実行: `dry-run` / `fetch` / `weekly`
 
 永続保存の順序:
@@ -234,7 +235,7 @@ Apple 側の instance が 35 日で消えても、保存済みの日次集計は
 | `stoppedDueToInactivity` | 長期間取得していない。Admin キーで再度 ONGOING を要求する |
 | iOS 401 / 403 | Key ID、Issuer、`.p8`、ロール。日次に Admin を使っていないか |
 | iOS の直近日が `delayed` | Discovery 3 日、Downloads 2 日、Sessions 5 日の確定待ち |
-| Play 403 | service account が Play Console に招待されているか。bucket 名が `pubsite_prod_rev_...` か |
+| Play 403 | service account が Play Console に招待されているか。bucket 名が Cloud Storage URI と一致しているか。招待直後なら権限反映待ちか |
 | Play の最新日が数日前 | 公式どおり 3〜7 日遅れ。欠損ではなく遅延 |
 | 検索語が `Other` | 閾値未満。実測ゼロではない |
 | iOS の 28 日比較が欠ける | snapshot 未取得、または永続ストア未復元。`history.sufficient_for_28d_compare` を見る |
