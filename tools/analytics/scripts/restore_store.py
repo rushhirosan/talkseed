@@ -10,9 +10,15 @@ import sys
 import zipfile
 from pathlib import Path
 from urllib.error import HTTPError
-from urllib.request import Request, urlopen
+from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 
 ARTIFACT_NAME = "talk-shuffle-analytics-store"
+REDIRECT_STATUSES = {301, 302, 303, 307, 308}
+
+
+class _NoRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):  # noqa: ANN001
+        return None
 
 
 def main() -> int:
@@ -49,9 +55,25 @@ def _get_json(url: str, token: str) -> dict:
 
 
 def _download_zip(url: str, token: str) -> bytes:
+    """GitHub の artifact URL は署名付き URL へ飛ばす。Authorization を転送すると 401 になる。"""
     request = Request(url, headers=_headers(token))
+    opener = build_opener(_NoRedirect)
     try:
-        with urlopen(request) as response:
+        with opener.open(request) as response:
+            if response.status in REDIRECT_STATUSES:
+                return _download_redirect(response.headers.get("Location"))
+            return response.read()
+    except HTTPError as exc:
+        if exc.code in REDIRECT_STATUSES:
+            return _download_redirect(exc.headers.get("Location") if exc.headers else None)
+        raise SystemExit(f"artifact の取得に失敗しました: HTTP {exc.code}") from exc
+
+
+def _download_redirect(location: str | None) -> bytes:
+    if not location:
+        raise SystemExit("artifact の取得に失敗しました: redirect 先がありません")
+    try:
+        with urlopen(location) as response:
             return response.read()
     except HTTPError as exc:
         raise SystemExit(f"artifact の取得に失敗しました: HTTP {exc.code}") from exc
